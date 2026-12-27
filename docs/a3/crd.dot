@@ -1,0 +1,20 @@
+digraph CRD {
+graph [rankdir=TB,bgcolor="white",pad=0.12,nodesep=0.27,ranksep=0.36,splines=polyline,fontname="DejaVu Sans",dpi=220];
+node [shape=box,fontname="DejaVu Sans",fontsize=13,margin="0.10,0.05"];
+edge [fontname="DejaVu Sans",fontsize=11,dir=none];
+T [label="trainers\n_id, name\nspecialties[0..8]"];
+P [label="plans\n_id, trainerId, name, goal\ntargets[1..20] embedded"];
+M [label="members\n_id, name, joinedAt, status"];
+A [label="plan_assignments\n_id, memberId, planId\nstartDate, status"];
+W [label="workouts\n_id, memberId, assignmentId?\nstartedAt, durationMin, totalSets\nplanNameSnapshot?\nexercises[1..20] embedded"];
+D [label="daily_activity\n_id, memberId, date\nsteps, activeMinutes"];
+{rank=same; T; P}
+{rank=same; M; A}
+{rank=same; D; W}
+T -> P [label="1 : 0..N\ntrainerId"];
+P -> A [label="1 : 0..N\nplanId"];
+M -> A [label="1 : 0..N\nmemberId"];
+M -> D [label="1 : 0..N\nmemberId"];
+M -> W [label="1 : 0..N\nmemberId"];
+A -> W [label="0..1 : 0..N\nassignmentId"];
+}
