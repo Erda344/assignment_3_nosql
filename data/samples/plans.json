@@ -1,0 +1,30 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000003"
+  },
+  "trainerId": {
+    "$oid": "675000000000000000000002"
+  },
+  "name": "Upper Body Strength",
+  "goal": "strength",
+  "targets": [
+    {
+      "exercise": "Bench press",
+      "sets": {
+        "$numberInt": "3"
+      },
+      "reps": {
+        "$numberInt": "8"
+      }
+    },
+    {
+      "exercise": "Lat pulldown",
+      "sets": {
+        "$numberInt": "4"
+      },
+      "reps": {
+        "$numberInt": "10"
+      }
+    }
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000005"
+  },
+  "memberId": {
+    "$oid": "675000000000000000000001"
+  },
+  "assignmentId": {
+    "$oid": "675000000000000000000004"
+  },
+  "planNameSnapshot": "Upper Body Strength",
+  "startedAt": {
+    "$date": "2026-12-20T12:00:00Z"
+  },
+  "durationMin": {
+    "$numberInt": "52"
+  },
+  "totalSets": {
+    "$numberInt": "7"
+  },
+  "exercises": [
+    {
+      "name": "Bench press",
+      "sets": {
+        "$numberInt": "3"
+      },
+      "reps": {
+        "$numberInt": "8"
+      },
+      "weightKg": {
+        "$numberDouble": "62.5"
+      }
+    },
+    {
+      "name": "Lat pulldown",
+      "sets": {
+        "$numberInt": "4"
+      },
+      "reps": {
+        "$numberInt": "10"
+      },
+      "weightKg": {
+        "$numberDouble": "45.0"
+      }
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000001"
+  },
+  "name": "Alex Karimov",
+  "joinedAt": {
+    "$date": "2026-11-01T00:00:00Z"
+  },
+  "status": "active"
+}

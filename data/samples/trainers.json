@@ -1,0 +1,10 @@
+{
+  "_id": {
+    "$oid": "675000000000000000000002"
+  },
+  "name": "Dana Sadykova",
+  "specialties": [
+    "strength",
+    "mobility"
+  ]
+}
